@@ -44,6 +44,8 @@ O **Cardápio-Digital** é um projeto em desenvolvimento com o objetivo de ofere
 
 ## Status e Roadmap
 
+Deploy:
+
 > Projeto em fase inicial de configuração.
 
 - [ ] Estruturação do repositório (front-end e back-end)
