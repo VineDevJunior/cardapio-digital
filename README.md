@@ -70,4 +70,4 @@ cd cardapio-digital
 
 ## Autor
 
-Desenvolvido por [VineDevJunior](https://github.com/VineDevJunior).
+Desenvolvido por [VineDevJunior](https://github.com/VineDevJunior),(https://www.linkedin.com/in/vinedevjunior/).
